@@ -1,45 +1,72 @@
 # Privacy statement – TeamCreatorr
 
-_Last updated: November 2026_
+_Last updated: November 2026 (version 1 of the online part)_
 
-TeamCreatorr is made by Notoriouzz. This statement explains what happens to your data. In short: **nothing leaves your phone unless you share it yourself.**
+TeamCreatorr is made by Notoriouzz. The controller of your data is Notoriouzz. Contact: notoriouzz+teamcreatorr@proton.me.
 
-## What the app collects
+TeamCreatorr comes in two versions:
 
-Nothing. TeamCreatorr has no account, no analytics, no ads, no crash reporting and no tracking of any kind. The developer never receives any of your data.
+- **Offline** (the APK on GitHub): **nothing leaves your phone unless you share it yourself.**
+- **Online** (Google Play and the website): a group shares its data through a server. See [Online version](#online-version) below. The same text is on https://teamcreatorr-7e96f.web.app/privacy (Dutch: /privacybeleid).
 
-## Internet
+Both versions: no ads, no analytics, no crash reporting, no tracking.
 
+## Offline version
+
+### What the app collects
+Nothing. The offline version has no account, no analytics, no ads, no crash reporting and no tracking of any kind. The developer never receives any of your data.
+
+### Internet
 The app has no permission to use the internet, so it cannot send or receive data. There is one exception: the "Buy me a coffee" link in Settings opens the Ko-fi website in your own browser, outside the app.
 
-## Where your data is stored
-
+### Where your data is stored
 Players, matches, results, goals, points and settings are stored only in the app's private storage on your phone. Other apps cannot read this storage. Android's cloud backup is switched off for this app, so your data is not copied to Google or anywhere else.
 
-## Profile photos
+### Profile photos
+Version 2.0.0 lets you pick photos for players; they are scaled down and stored inside the app on your phone, and are **never** included in a backup file, a shared message or a shared image. Newer versions no longer use photos (a drawn avatar instead); old photo files are removed when you delete a player or start over.
 
-Photos you pick for players are scaled down and stored inside the app on your phone. They are **never** included in a backup file, a shared message or a shared image.
-
-## Backups
-
+### Backups
 You can make a backup file yourself (Settings → Make backup). You decide where to save it and who you give it to. The file contains your players, matches and settings, but no photos. It is not encrypted, so anyone who has the file can read it. Keep it somewhere safe.
 
-## Sharing
-
+### Sharing
 When you tap **Share**, the app prepares a message or an image (line-up, result or standings) and opens Android's share menu. You choose the app and the recipients. Nothing is sent automatically.
 
-## Deleting your data
-
+### Deleting your data
 You can delete players, matches or everything at any time in the app (Settings → Start over). Uninstalling the app removes all its data from your phone.
 
-## Children
+## Online version
 
-TeamCreatorr does not collect personal data from anyone, including children.
+### What data, and why
+- **Account.** The owner signs in with e-mail and password or with Google (Google then gives us your name, e-mail address and profile picture address). Members and viewers get an anonymous account: only a random number.
+- **Group.** Name, settings (team size, sign-up, regular day and time, time zone), points and locations (name, optional map link).
+- **Players.** Name (max. 30 characters), optional nickname, active, substitute, a drawn avatar (no photo), and the linked member account.
+- **Members.** Role, linked player, since when, which invite and which version of the terms of use was accepted.
+- **Matches.** Date, time, location, sign-ups (time, waiting list, who signed up), teams, result, goals per player, point corrections with a reason, who entered the result, and the reason for a cancelled match.
+- **Invites.** An 8-character code, valid for 7 days, with group name, role and, for a player, name, avatar and a short standing.
+- **Technical.** Created and changed times and which account changed something. App Check checks that requests come from the real app or website. Push notifications are off for now; if switched on later, the push address of your phone (Firebase Cloud Messaging) is kept with your membership.
+
+The data is only used to run the service: sign-ups, teams, results and standings.
+
+### Who sees what
+Everything in a group is visible to everyone in that group (owner, admins, members, viewers). Changes follow the role. Whoever has an invite link sees what is in that invite. Nobody outside the group sees the data.
+
+### Where and how long
+Google Firebase (Cloud Firestore), region europe-west4 (the Netherlands). Your phone keeps a copy and the last 4 weekly backups of the group, inside the app. Data is kept as long as the group exists. Leaving a group removes your membership; deleting the group removes everything of it. Deleting a player erases the name.
+
+### Processors
+Google Firebase: Authentication, Cloud Firestore, Hosting, App Check with Play Integrity (app) and reCAPTCHA (website). Some of these services may run outside the EU under the EU standard contractual clauses. See https://firebase.google.com/support/privacy.
+
+### Your rights
+You may see, correct, delete, restrict, object to and take your data with you. Mail us. You can also complain to your data protection authority (in the Netherlands: Autoriteit Persoonsgegevens).
+
+### Deleting your account
+In the app: Settings → Delete account. Without the app: https://teamcreatorr-7e96f.web.app/delete-account.
+
+## Children
+The offline version collects no personal data from anyone. The online version is for everyone aged 16 or older; younger only with permission from a parent or guardian.
 
 ## Changes
-
 If this statement changes, the new version will be published here with a new date.
 
 ## Contact
-
-Questions? Open an issue in the public TeamCreatorr repository on GitHub.
+Questions? Mail notoriouzz+teamcreatorr@proton.me or open an issue in the public TeamCreatorr repository on GitHub.

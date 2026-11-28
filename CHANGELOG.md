@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0 – 2026-11-28
+
+- **New rating.** If your team wins, you go up; if your team loses, you go down. Never the other way round. Beating a stronger team gives more, losing to a stronger team costs less, and scoring more than average in a match gives a little extra. New players start at 60. All ratings are recalculated once when you update.
+- **Clearer strength bar.** When you make teams, the bar shows each team's chance to win (for example 64–36%), so even a small difference is visible. It also tells you when the two best players are in the same team.
+- **Where you play.** When you create a match you can pick the place (optional). Places you used before are listed, and X removes one from the list. The place is shown on the match and on the shared team and result images.
+- **Avatars instead of photos.** Every player gets a drawn avatar you can design yourself (type, skin, hair, beard); the shirt takes the team colour. Photos are gone; old photo files are removed when you delete a player or start over.
+- **Podium and arrows.** Home shows a top-3 podium. The standings show whether a player moved up or down, and a promoted player is shown in gold until the next match.
+- **New icon and colour.** A new TC icon, and the offline app now uses turquoise so it is easy to tell apart.
+- **Backups** now include each match's place and each player's avatar (backup version 3). Version 2.0.0 cannot read a backup made with 2.1.0; older backups can still be restored.
+
 ## 2.0.0 – 2026-11-17
 
 A complete rebuild of TeamCreatorr.

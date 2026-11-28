@@ -5,18 +5,20 @@
 [![License](https://img.shields.io/badge/License-All%20rights%20reserved-blue)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)](#install)
 [![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF)](#)
-[![Download](https://img.shields.io/badge/Download-APK-B8F23A)](https://github.com/notoriouzz/TeamCreatorr/releases/latest/download/TeamCreatorr.apk)
+[![Download](https://img.shields.io/badge/Download-APK-2EE6C8)](https://github.com/notoriouzz/TeamCreatorr/releases/latest/download/TeamCreatorr.apk)
 
 ---
 
 ## Features
 
-- **Fair teams in seconds.** Pick who plays and TeamCreatorr splits them into two even teams based on each player's rating. A strength bar shows how even it is.
+- **Fair teams in seconds.** Pick who plays and TeamCreatorr splits them into two even teams based on each player's rating. A strength bar shows each team's chance to win, and warns when the two best players are in the same team.
 - **Duos.** Keep two players together, or always against each other.
 - **Drag to swap.** Not happy with a team? Drag a player onto a player in the other team and they swap places.
 - **Results and goal scorers.** Enter the score with − and +, and tap players to give them goals. Goals you don't assign count as "Unknown". You can also skip the scorers and save only the final score.
 - **Standings.** Players earn points for attendance, draws and wins (you choose how many). Corrections, form and goals per player are all included.
-- **FC-style rating (55–95).** Every player gets a card with a rating and four attributes: WIN, FORM, GOALS and DEFENCE. The [user guide](USER_GUIDE.md) explains how it works.
+- **FC-style rating (55–95).** Win and you go up, lose and you go down. Every player gets a card with a rating and four attributes: WIN, FORM, GOALS and DEFENCE. The [user guide](USER_GUIDE.md) explains how it works.
+- **Avatars.** Design a drawn avatar for every player; no photos needed.
+- **Where you play.** Add the place to a match; it shows on the shared images.
 - **Share with your group.** Send the line-up, the result and the standings as an image. Nothing is ever sent automatically.
 - **Light and dark theme**, in **English, Dutch and Turkish**.
 - **Backups.** Save everything to one file and restore it on a new phone.
@@ -46,7 +48,7 @@ Version 2.0 uses a new signing key, so it can't be installed over 1.x:
 
 ## Privacy
 
-TeamCreatorr has no account, no internet permission, no ads and no tracking. Everything stays on your phone, and profile photos never leave it. Read the full [privacy statement](PRIVACY.md).
+TeamCreatorr has no account, no internet permission, no ads and no tracking. Everything stays on your phone. Read the full [privacy statement](PRIVACY.md).
 
 ## Support
 

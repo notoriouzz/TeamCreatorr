@@ -2,6 +2,8 @@
 
 TeamCreatorr has a floating menu at the bottom with five places: **Home · Players · [+ New match] · Standings · Matches**. Settings are behind the gear icon on the Home screen. Detail screens and the new-match steps have a back arrow at the top left instead of the menu.
 
+**Home** shows the next match, a **podium** with the top 3 of the standings, and the last result.
+
 ## Players
 
 - Tap **+ Player** to add one player (name and optional nickname) or several at once (one name per line).
@@ -11,20 +13,20 @@ TeamCreatorr has a floating menu at the bottom with five places: **Home · Playe
   - If the name belongs to an **inactive** player, the app asks whether it is the same person. If it is, that player becomes active again with their full history. If not, you choose a different name.
   - When you add several players at once, all new names are saved straight away. Names that already exist then come up one by one ("Name 1 of 2"), and you can rename or skip each of them.
 - Search, and sort by **Rating**, **Points** or **Name**. Inactive players are in a collapsed block at the bottom.
-- Tap a player to open their card. The pencil changes the name, nickname or photo. The photo always stays on your phone.
+- Tap a player to open their card. The pencil changes the name or nickname; tap the avatar to design it (type, skin, hair, beard). In a team the shirt takes the team colour.
 - **Long names.** Where space is short (standings, top 3, teams and the share images) one rule applies: if the name fits, you see the name. If not and the player has a nickname, you see the nickname. Otherwise only that name gets a bit smaller (other names keep their size), and if it still does not fit it is shortened with "…". The player list and the player card always show the full name.
 - Under **⋮** you can:
   - **Set inactive.** The player no longer appears in the pickers, but their history and points stay. You can make them active again at any time.
-  - **Delete permanently.** Name, nickname and photo are erased and the player disappears from all lists and the standings. Old matches stay correct: there the player is shown as "Former player" and their goals count as "Unknown". This cannot be undone. A player who never played is removed completely.
+  - **Delete permanently.** Name, nickname and avatar are erased and the player disappears from all lists and the standings. Old matches stay correct: there the player is shown as "Former player" and their goals count as "Unknown". This cannot be undone. A player who never played is removed completely.
 
 ## New match
 
 Tap the big **+** in the menu.
 
-1. **Setup:** choose the team size (3 v 3 up to 11 v 11), the date, and whether the app should split fairly by rating (on by default).
+1. **Setup:** choose the team size (3 v 3 up to 11 v 11), the date, where you play (optional; places you used before are listed, tap X to remove one from the list), and whether the app should split fairly by rating (on by default).
 2. **Players:** pick exactly the number of players needed. "Everyone" and "Clear" help.
 3. **Duos** (optional): see below.
-4. **Teams:** the app makes two teams. The strength bar shows the total rating of each team and whether it is fair.
+4. **Teams:** the app makes two teams. The strength bar shows each team's chance to win, worked out from the ratings (for example 64–36%): up to 55% is fair, up to 62% reasonable, more is uneven. If the two best players are in the same team, a note says so.
    - Drag a player onto a player in the other team to swap them.
    - To scroll, swipe next to the players. While dragging, the screen scrolls by itself when you reach the top or bottom edge.
    - **Again** makes a new split. **Confirm** saves the match.
@@ -64,32 +66,25 @@ For every match played, a player gets:
 
 You can change these numbers in **Settings → Point system**. After you confirm, everything is recalculated, including earlier matches.
 
-The standings table shows **P** (played), **W** (won), **D** (drawn), **L** (lost), the **ball** (goals) and **PTS** (points). Under each name, five small blocks show the **form** of the last five matches (green win, grey draw, red loss; newest on the right). In Dutch the columns are P · W · G · V, in Turkish O · G · B · M. Tap **Share** to send the standings as an image with the same columns (top 12, without form or photos).
+The standings table shows **P** (played), **W** (won), **D** (drawn), **L** (lost), the **ball** (goals) and **PTS** (points). Under each name, five small blocks show the **form** of the last five matches (green win, grey draw, red loss; newest on the right). In Dutch the columns are P · W · G · V, in Turkish O · G · B · M. Tap **Share** to send the standings as an image with the same columns (top 12, without form). Next to each place, a green ▲, red ▼ or grey – shows whether the player moved up or down since the last match. A player who just reached a higher level (bronze → silver → gold) is shown in gold until the next match.
 
 In a player's profile, **Points breakdown** shows how their points add up: attendance, draws and wins (always shown, also when 0), corrections, and the points per match. You can add a **correction** there, with a number of points (also negative) and a reason, for example for organising a tournament.
 
 ## Rating
 
-Every player gets a rating from **55 to 95**, like in FC. Your rating compares you with the rest of the group: the best player ends up around 90–95, the middle around 75, and the weakest around 55–60.
+Every player gets a rating from **55 to 95**, like in FC. New players start at **60** (bronze).
 
-**Step 1 – performance (0–1)**, from four parts:
+After every match:
+- **Your team wins: you go up. Your team loses: you go down.** Never the other way round.
+- **How much depends on the opponent.** The app compares the average rating of both teams. Beating a stronger team gives more; losing to a stronger team costs less. Beating a much weaker team gives only a little.
+- **Big results count a bit more:** 2 goals difference ×1.25, 3 or more ×1.5.
+- **Goals:** in matches where scorers were filled in, scoring more than the average player in that match gives a small extra (at most 1 point); scoring less, a little less. A loser never goes up because of goals, a winner never goes down.
+- **New players move faster:** in your first 5 matches changes are twice as big.
+- **Did not play?** Your rating stays the same.
 
-| Attribute | Weight | How |
-|---|---|---|
-| **WIN** | 35% | (wins + ½ × draws) ÷ matches played |
-| **FORM** | 25% | last 5 matches, win = 1, draw = ½, loss = 0; the newest match counts most (5-4-3-2-1) |
-| **GOALS** | 20% | goals per match ÷ the highest average in the group; only matches where at least one goal was assigned to a player count |
-| **DEFENCE** | 20% | 1 − (goals conceded by your team per match ÷ the highest average in the group) |
+A normal match between fair teams moves your rating by about 1–2 points (3 in your first matches).
 
-If there is no goal information, the GOALS part is left out and the other weights grow in proportion.
-
-**Step 2 – compare with the group.** Players are ranked by performance (worst 0, best 1).
-
-**Step 3 – FC scale.** `basis = 55 + 40 × (0.7 × rank + 0.3 × performance)`.
-
-**Step 4 – reliability.** New players start at the group average and move towards their own level as they play more: halfway after 3 matches, 80% of the way after 12 matches.
-
-The card shows the four attributes as numbers from 0 to 99. The colour is **gold** from 75, **silver** from 65 to 74, and **bronze** below 65. Manual point corrections and matches without a result never affect the rating.
+The card also shows four attributes from 0 to 99, next to the rating: **WIN** (how often your team wins), **FORM** (last 5 matches, the newest counts most), **GOALS** (per match, compared with the best scorer; only matches with scorers) and **DEFENCE** (how few goals your team concedes). The colour is **gold** from 75, **silver** from 65 to 74, and **bronze** below 65. Manual point corrections and matches without a result never affect the rating.
 
 ## Settings
 
@@ -101,6 +96,6 @@ The card shows the four attributes as numbers from 0 to 99. The colour is **gold
 
 ## Backup and privacy
 
-The app works without internet and collects nothing. Everything stays on your phone, so make a backup now and then (**Settings → Make backup**) and keep the file in a safe place. Profile photos are never included. With **Restore backup** you can merge the file with what is in the app, or replace everything.
+The app works without internet and collects nothing. Everything stays on your phone, so make a backup now and then (**Settings → Make backup**) and keep the file in a safe place. Avatars are included (they are just a short code), photos never. With **Restore backup** you can merge the file with what is in the app, or replace everything.
 
 **Moving to a new phone:** make a backup on the old phone, install TeamCreatorr on the new phone, and restore the backup there.
