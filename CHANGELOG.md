@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 – 2026-11-28
+
+- **Change the teams after Confirm.** As long as there is no result, the match shows **Swap** next to the line-up: drag a player onto a player in the other team, then **Save**.
+- **Substitutions.** In Swap, tap a player to choose who comes in at the same place: another player from the group (also an inactive one, who becomes active again) or a new player.
+- **Change the place later.** Open a match and tap ⋮ → **Change location** to pick another place, add a new one, or tap the chosen one again to remove it.
+- **One notice after updating.** If you come from 2.0.0, the notes about photos and the new rating now appear together in one window.
+
 ## 2.1.0 – 2026-11-28
 
 - **New rating.** If your team wins, you go up; if your team loses, you go down. Never the other way round. Beating a stronger team gives more, losing to a stronger team costs less, and scoring more than average in a match gives a little extra. New players start at 60. All ratings are recalculated once when you update.

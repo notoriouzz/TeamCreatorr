@@ -33,6 +33,10 @@ Tap the big **+** in the menu.
 
 After **Confirm** you can **Share** the line-up as an image, or tap **Continue**. You then see the match with two buttons: **Enter result** and **Enter later**. Enter later takes you back to Home.
 
+Until the result is entered, the match shows **Swap** next to Line-up. Drag a player onto a player in the other team to swap them, or tap a player to bring someone else in at the same place (another player from the group, or a new one). Tap **Save** when you're done.
+
+To change the place of a match later, open it and tap ⋮ → **Change location**. Tap the chosen place again to remove it from the match.
+
 ## Duos
 
 A duo is two players who always play **together**, or always **apart** (against each other).
