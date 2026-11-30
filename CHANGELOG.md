@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.3.0 – 2026-11-30
+
+The first version that is also on Google Play.
+
+- **New rating.** Goals count more (every next goal in the same match a little less), and a keeper counts the goals their team conceded instead of their own goals. After your first 5 matches your rating moves at most 6 per match. Winning still means up, losing still means down. All ratings are recalculated once; a notice tells you so.
+- **Keepers.** Give a player the role **Keeper** (at + Player or with the pencil). When you make teams, two keepers always go to different teams. Afterwards, open a match → ⋮ → **Keepers** to set who kept goal; the match shows "Keeper" under the name.
+- **Start level.** New players start at **Bronze (60), Silver (70) or Gold (80)**. You can change it later; the rating is then recalculated.
+- **Guests.** "Inactive" is now called **guest**: not in the standings or the pickers, but their matches still count. When you make teams or adjust them, tap a player to bring in someone else or a **New player** (saved as a guest).
+- **Nicknames everywhere,** with **Settings → Show names** to show real names instead. Two players cannot share a nickname, and search finds nicknames too.
+- **New podium** for the top 3, on Home and in the standings.
+- **Map link for a place.** Give a place a Google Maps link; Home shows the place and opens Maps, and the link goes along when you share the teams.
+- **Adjust** (was Swap) next to the line-up. The teams step shows the names without avatars, so long names fit better. The note about the two best players being together is gone.
+- With equal points and wins, the player with more goals ranks higher.
+- Database version 8 (your data stays). Backups now include start level, roles and map links, and can still be read by 2.2.0.
+
 ## 2.2.0 – 2026-11-28
 
 - **Change the teams after Confirm.** As long as there is no result, the match shows **Swap** next to the line-up: drag a player onto a player in the other team, then **Save**.

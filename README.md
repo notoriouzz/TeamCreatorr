@@ -11,14 +11,15 @@
 
 ## Features
 
-- **Fair teams in seconds.** Pick who plays and TeamCreatorr splits them into two even teams based on each player's rating. A strength bar shows each team's chance to win, and warns when the two best players are in the same team.
+- **Fair teams in seconds.** Pick who plays and TeamCreatorr splits them into two even teams based on each player's rating. A strength bar shows each team's chance to win. Two keepers always go to different teams.
 - **Duos.** Keep two players together, or always against each other.
-- **Drag to swap.** Not happy with a team? Drag a player onto a player in the other team and they swap places.
+- **Drag to swap, tap to substitute.** Drag a player onto a player in the other team to swap them, or tap a player to bring in someone else or a guest.
 - **Results and goal scorers.** Enter the score with − and +, and tap players to give them goals. Goals you don't assign count as "Unknown". You can also skip the scorers and save only the final score.
 - **Standings.** Players earn points for attendance, draws and wins (you choose how many). Corrections, form and goals per player are all included.
-- **FC-style rating (55–95).** Win and you go up, lose and you go down. Every player gets a card with a rating and four attributes: WIN, FORM, GOALS and DEFENCE. The [user guide](USER_GUIDE.md) explains how it works.
+- **FC-style rating (55–95).** Win and you go up, lose and you go down; goals count, and a keeper counts the goals against. New players start at Bronze (60), Silver (70) or Gold (80). Every player gets a card with a rating and four attributes: WIN, FORM, GOALS and DEFENCE. The [user guide](USER_GUIDE.md) explains how it works.
 - **Avatars.** Design a drawn avatar for every player; no photos needed.
-- **Where you play.** Add the place to a match; it shows on the shared images.
+- **Where you play.** Add the place to a match, with an optional Google Maps link; it shows on Home and on the shared images.
+- **Nicknames and a top-3 podium.** Nicknames show everywhere (or choose real names), and the standings start with a podium.
 - **Share with your group.** Send the line-up, the result and the standings as an image. Nothing is ever sent automatically.
 - **Light and dark theme**, in **English, Dutch and Turkish**.
 - **Backups.** Save everything to one file and restore it on a new phone.
